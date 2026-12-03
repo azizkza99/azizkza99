@@ -74,7 +74,7 @@ open_to:    industrial engineering · operations · supply chain · industrial d
 | 🔁 **[Kayan](https://github.com/azizkza99/kayan-app)** | Arabic-first workflow inquiry system with validated submissions and Row Level Security | React · TypeScript · Supabase | [Demo ↗](https://kayan-app-henna.vercel.app) |
 | ☕ **ECLIPSE** | Bilingual specialty-coffee experience with server validation and email integration | TanStack Start · TypeScript · Resend | [Demo ↗](https://eclipse-luxury-experience.vercel.app/) |
 | 🖥️ **[Aether OS](https://github.com/azizkza99/aether-os)** | Accessible browser OS simulation with a command parser and in-memory file system | React · Canvas · Tailwind | [Demo ↗](https://aether-os-seven-kappa.vercel.app) |
-| 🌅 **[AFOQ](https://github.com/azizkza99/afoq-landing-page)** | Bilingual studio experience with optimized media and RTL/LTR architecture | React · Tailwind · Vite | [Demo ↗](https://afoq-landing-page.vercel.app) |
+| 🌅 **[AFOQ](https://github.com/azizkza99/afoq-landing-page)** | Bilingual studio experience with optimized media and RTL/LTR architecture | React · Tailwind · Vite | [Demo ↗](https://afoq-landing-page-alpha.vercel.app) |
 | 🤖 **[Nexus AI](https://github.com/azizkza99/nexus-ai-template)** | Bilingual AI-automation SaaS concept with a product-planning workspace | React · Tailwind · Vite | [Demo ↗](https://nexus-ai-rho-two.vercel.app) |
 | 📄 **[CV / Portfolio](https://github.com/azizkza99/CV)** | Bilingual portfolio with case studies and downloadable Arabic/English resumes | React · Vite · Python | [Visit ↗](https://cv-ruby-two.vercel.app) |
 
