@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://cv-ruby-two.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=14B8A6&center=true&vCenter=true&width=640&lines=Production+Planning+%C2%B7+Process+Improvement+%C2%B7+Supply+Chain;Turning+operations+data+into+smarter+workflows;Arabic-first+web+systems+%C2%B7+RTL+%2F+LTR;React+%C2%B7+TypeScript+%C2%B7+Supabase+%C2%B7+Three.js" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=14B8A6&center=true&vCenter=true&width=640&lines=Production+Planning+%C2%B7+Process+Improvement+%C2%B7+Supply+Chain;Supply+Chain+Analysis+%C2%B7+Mixed-Integer+Programming;Arabic-first+web+systems+%C2%B7+RTL+%2F+LTR;React+%C2%B7+TypeScript+%C2%B7+Supabase+%C2%B7+Three.js" alt="Typing intro" />
   </a>
 </p>
 
@@ -26,18 +26,18 @@
 
 **English**
 
-Industrial Engineer working as a **Procurement & Cash-in-Transit Specialist** in Jeddah, Saudi Arabia. I bring hands-on experience from production planning, manufacturing operations, quality inspection, and EPC coordination in Türkiye and Saudi Arabia.
+Industrial Engineer working as a **Procurement & Cash-in-Transit Specialist** in Jeddah, Saudi Arabia. I have internship experience in production planning, process improvement, and quality inspection at manufacturers in Türkiye, and in EPC project coordination in Saudi Arabia.
 
-Alongside engineering, I build **AI-powered automations** and **bilingual Arabic/English web systems** that remove manual reporting and repetitive work.
+Alongside engineering, I take on freelance **bilingual Arabic/English web, automation, and 3D projects**.
 
 </td>
 <td width="50%" valign="top" dir="rtl" align="right">
 
 **العربية**
 
-مهندس صناعي أعمل **أخصائي مشتريات ونقل الأموال** في جدة. عندي خبرة عملية في تخطيط الإنتاج، وعمليات التصنيع، وفحص الجودة، وتنسيق مشاريع EPC في تركيا والسعودية.
+مهندس صناعي أعمل **أخصائي مشتريات ونقل الأموال** في جدة. لدي خبرة تدريبية في تخطيط الإنتاج وتحسين العمليات وفحص الجودة لدى شركات تصنيع في تركيا، وفي تنسيق مشاريع EPC في السعودية.
 
-إلى جانب الهندسة، أبني **أتمتة بالذكاء الاصطناعي** و**أنظمة ويب عربية/إنجليزية** تختصر التقارير اليدوية والعمل المتكرر.
+إلى جانب الهندسة، أنفذ مشاريع حرة ثنائية اللغة في **الويب والأتمتة والتصميم ثلاثي الأبعاد**.
 
 </td>
 </tr>
@@ -48,13 +48,13 @@ education:  B.Sc. Industrial Engineering — Üsküdar University
 focus:      [production-planning, process-improvement, supply-chain, procurement, lean-5s, quality]
 languages:  { arabic: native, english: C1, turkish: B1 }
 based_in:   Jeddah, Saudi Arabia
-open_to:    industrial engineering · production planning · operations · supply chain · industrial digitalization
+open_to:    entry-level Industrial Engineer or Planning Engineer roles (Riyadh · Eastern Province · Jeddah)
 ```
 
 ## 🧰 Toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,python,tailwind,vite,threejs,supabase,postgres,vercel,git,figma&perline=12" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,vite,threejs,supabase,postgres,vercel,git&perline=12" alt="Tech stack" />
 </p>
 
 <p align="center">
@@ -70,7 +70,7 @@ open_to:    industrial engineering · production planning · operations · suppl
 
 - **Integrated Supply Chain & Revenue Analysis** — analyzed procurement, production, and revenue data (85% machine utilization, 0.5–1.5% waste) to find cost and process-improvement opportunities.
 - **Virtual Machine Placement under QoS Constraints** — formulated a Mixed-Integer Programming model that reached a zero optimality gap in tested demand scenarios.
-- **Workforce Planning & Employee Selection** — analyzed a 14-question survey across eight companies covering selection, development, and succession planning.
+- **Human Resources Planning & Employee Selection** (graduation project) — analyzed a 14-question survey across eight companies using workforce planning, job analysis, succession planning, and employee-selection methods.
 
 ## 🚀 Featured Projects
 
@@ -79,7 +79,7 @@ open_to:    industrial engineering · production planning · operations · suppl
 | 🧊 **[FORM 3D Door Configurator](https://github.com/azizkza99/bezi-product-viewer)** | Interactive 3D door configurator linking product specs to visual decisions | React · Three.js · WebGL | [Demo ↗](https://bezi-product-viewer.vercel.app) |
 | 🔁 **[Kayan](https://github.com/azizkza99/kayan-app)** | Arabic-first workflow-automation interface concept with form validation and Row Level Security | React · TypeScript · Supabase | [Demo ↗](https://kayan-app-henna.vercel.app) |
 | ☕ **ECLIPSE** | Bilingual specialty-coffee experience with server validation and email integration | TanStack Start · TypeScript · Resend | [Demo ↗](https://eclipse-luxury-experience.vercel.app/) |
-| 📄 **[CV / Portfolio](https://github.com/azizkza99/CV)** | Bilingual portfolio with case studies and downloadable Arabic/English resumes | React · Vite · Python | [Visit ↗](https://cv-ruby-two.vercel.app) |
+| 📄 **[CV / Portfolio](https://github.com/azizkza99/CV)** | Bilingual portfolio with case studies and downloadable Arabic/English resumes | React · Vite | [Visit ↗](https://cv-ruby-two.vercel.app) |
 
 ## 🛒 Digital Products
 
